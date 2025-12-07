@@ -13,8 +13,6 @@ MAX_TILT = 1900
 MIN_PAN = 600
 MAX_PAN = 2400
 
-
-
 # Step size per command
 STEP = 50         # microseconds
 
